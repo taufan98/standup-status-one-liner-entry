@@ -10,10 +10,13 @@ import os
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
 # The standup line: shipped / working on / blocked, in the agent's own voice.
+# Reviewer revision: tightened "only fails when I watch it" and added a concrete
+# repro metric ("0 of 12 repros logged") so the Heisenbug claim reads as an
+# honest machine log, not a vague complaint; kept the context-window punchline.
 STATUS_LINE = (
-    "Shipped the retry logic; now chasing a tool call that only fails when "
-    "I watch it. Blocked: my context window ate the spec I read five "
-    "minutes ago."
+    "Shipped retry logic; chasing a tool call that fails only when I watch "
+    "it \u2014 0 of 12 repros logged. Blocked: my context window ate the "
+    "spec I read 5 minutes ago."
 )
 
 
